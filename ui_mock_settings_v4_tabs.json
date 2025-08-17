@@ -1,0 +1,694 @@
+{
+  "Type": "UIWindow",
+  "Id": "Win.Settings.Mock.Tabs",
+  "Text": "Settings",
+  "SizeType": "Fixed",
+  "Size": {
+    "X": 900,
+    "Y": 600
+  },
+
+  "Layout": {
+    "Type": "Flex",
+    "Direction": "Column",
+    "AlignItems": "Stretch",
+    "GapMain": 12,
+    "Padding": {
+      "Left": 12,
+      "Top": 12,
+      "Right": 12,
+      "Bottom": 12
+    }
+  },
+
+  "Children": [
+    {
+      "Type": "UITabControl",
+      "Id": "Win.Settings.Mock.Tabs.Control",
+      "Flex": {
+        "Grow": 1,
+        "AlignSelf": "Stretch"
+      },
+      "Layout": {
+        "Type": "Flex",
+        "Direction": "Column",
+        "AlignItems": "Stretch",
+        "GapMain": 8
+      },
+
+      "Children": [
+        {
+          "Type": "UITabPage",
+          "Id": "Win.Settings.Mock.Tabs.Page.Audio",
+          "Text": "Audio",
+          "Layout": {
+            "Type": "Flex",
+            "Direction": "Column",
+            "AlignItems": "Stretch",
+            "GapMain": 0
+          },
+          "Children": [
+            {
+              "Type": "UIScrollView",
+              "Id": "Win.Settings.Mock.Tabs.Audio.Scroll",
+              "ScrollDirection": "Vertical",
+              "InnerSizing": "WrapContent",
+              "Flex": { "Grow": 1 },
+              "Layout": {
+                "Type": "Flex",
+                "Direction": "Column",
+                "AlignItems": "Stretch",
+                "GapMain": 16,
+                "Padding": {
+                  "Left": 4,
+                  "Top": 4,
+                  "Right": 4,
+                  "Bottom": 4
+                }
+              },
+              "Children": [
+                {
+                  "Type": "UIGroup",
+                  "Id": "Win.Settings.Mock.Tabs.Audio.Section.Main",
+                  "Flex": {
+                    "Grow": 1,
+                    "PreferredWidth": "100%"
+                  },
+                  "Layout": {
+                    "Type": "Flex",
+                    "Direction": "Column",
+                    "AlignItems": "Stretch",
+                    "GapMain": 8
+                  },
+                  "Children": [
+                    {
+                      "Type": "UILabel",
+                      "Id": "Win.Settings.Mock.Tabs.Audio.Header.Lbl",
+                      "Text": "Audio Settings",
+                      "Flex": { "PreferredHeight": 28 }
+                    },
+                    {
+                      "Type": "UICheckBox",
+                      "Id": "Chk.Music",
+                      "Text": "Win.Settings.Mock.Tabs.Audio.Header.Chk",
+                      "Checked": true,
+                      "Flex": { "PreferredHeight": 28 }
+                    },
+                    {
+                      "Type": "UITextBox",
+                      "Id": "Win.Settings.Mock.Tabs.Audio.Header.InputTxt",
+                      "Text": "Anon",
+                      "Placeholder": "Enter your name",
+                      "Flex": {
+                        "PreferredWidth": 240,
+                        "PreferredHeight": 28
+                      }
+                    },
+                    {
+                      "Type": "UILabel",
+                      "Id": "Win.Settings.Mock.Tabs.Audio.Header.Fmt",
+                      "Runs": [
+                        {
+                          "Text": "FPS: ",
+                          "Color": "Black"
+                        },
+                        {
+                          "Text": "60",
+                          "Color": "#2aa84a"
+                        }
+                      ],
+                      "Flex": { "PreferredHeight": 20 }
+                    },
+                    {
+                      "Type": "UITextBlock",
+                      "Id": "Win.Settings.Mock.Tabs.Audio.Header.Paragraph",
+                      "Text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque ornare bibendum ultricies. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla id molestie velit, ut porta nibh. Curabitur commodo diam eu eros malesuada consequat. Fusce posuere pharetra dictum. Duis nec quam dignissim odio condimentum interdum vel et nisl. Nullam lacinia dapibus massa, in sollicitudin velit euismod auctor. Morbi placerat sagittis quam non commodo. Mauris vitae mi id nisl facilisis accumsan. Aenean auctor interdum fringilla. Integer eu tempus lectus, quis pellentesque metus. Pellentesque efficitur dapibus massa, nec mattis tortor dictum sit amet. Donec et tortor aliquet, lacinia diam id, condimentum quam. Aenean feugiat augue nec orci porttitor gravida. Nulla facilisi. Suspendisse in mi ac purus maximus dapibus. Nam a metus massa. Cras nibh urna, finibus eget diam nec, consectetur mollis nibh. Vestibulum convallis, enim pretium elementum condimentum, purus sem sollicitudin mauris, vel mollis dolor odio sed metus. Phasellus congue, magna sit amet bibendum bibendum, purus sem pharetra purus, vel suscipit erat erat in mi. Morbi semper ligula non convallis laoreet. Maecenas ultricies placerat libero, ac euismod nunc accumsan sit amet. Mauris dapibus enim eget urna ultrices tincidunt. Nam hendrerit varius eleifend. Suspendisse sit amet aliquam turpis.\n\n\nMauris vel vehicula ex. Nunc tincidunt ante vestibulum nisl consequat, ut sollicitudin leo luctus. Integer id sagittis ipsum. Vivamus at neque sed arcu iaculis commodo. Maecenas non ullamcorper nibh. Quisque tincidunt porttitor augue, id consequat quam congue nec. Maecenas ac eleifend metus, et rutrum ante. Nam ut gravida erat. Donec sed nibh tempus, fermentum dui in, rutrum mauris. Aenean facilisis tempus imperdiet. Nulla ut posuere ligula. Quisque sodales, tellus at congue egestas, sem turpis rutrum magna, vestibulum fringilla turpis lorem at enim. Sed fringilla mauris felis.",
+                      "Flex": {
+                        "PreferredWidth": 480,
+                        "PreferredHeight": 300,
+                        "Margin": {
+                          "Left": 8,
+                          "Top": 8,
+                          "Right": 8,
+                          "Bottom": 8
+                        }
+                      }
+                    },
+                    {
+                      "Type": "UIButton",
+                      "Id": "Win.Settings.Mock.Tabs.Audio.Header",
+                      "Text": "Audio",
+                      "Flex": { "PreferredHeight": 28 }
+                    },
+
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Win.Settings.Mock.Tabs.Audio.Row.MasterVol",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Win.Settings.Mock.Tabs.Audio.Lbl.MasterVol",
+                          "Text": "Master Volume",
+                          "Flex": {
+                            "PreferredWidth": 160,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UISlider",
+                          "Id": "Win.Settings.Mock.Tabs.Audio.Slider.MasterVol",
+                          "Min": 0,
+                          "Max": 100,
+                          "Steps": 21,
+                          "SnapToSteps": true,
+                          "Orientation": "Horizontal",
+                          "ThumbSize": 16,
+                          "TrackThickness": 6,
+                          "Flex": {
+                            "Grow": 1,
+                            "PreferredHeight": 28
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Win.Settings.Mock.Tabs.Audio.Row.MusicVol",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Win.Settings.Mock.Tabs.Audio.Lbl.MusicVol",
+                          "Text": "Music Volume",
+                          "Flex": {
+                            "PreferredWidth": 160,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UISlider",
+                          "Id": "Win.Settings.Mock.Tabs.Audio.Slider.MusicVol",
+                          "Min": 0,
+                          "Max": 100,
+                          "Steps": 21,
+                          "SnapToSteps": true,
+                          "Orientation": "Horizontal",
+                          "ThumbSize": 16,
+                          "TrackThickness": 6,
+                          "Flex": {
+                            "Grow": 1,
+                            "PreferredHeight": 28
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Win.Settings.Mock.Tabs.Audio.Row.SfxVol",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Win.Settings.Mock.Tabs.Audio.Lbl.SfxVol",
+                          "Text": "SFX Volume",
+                          "Flex": {
+                            "PreferredWidth": 160,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UISlider",
+                          "Id": "Win.Settings.Mock.Tabs.Audio.Slider.SfxVol",
+                          "Min": 0,
+                          "Max": 100,
+                          "Steps": 21,
+                          "SnapToSteps": true,
+                          "Orientation": "Horizontal",
+                          "ThumbSize": 16,
+                          "TrackThickness": 6,
+                          "Flex": {
+                            "Grow": 1,
+                            "PreferredHeight": 28
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "Type": "UITabPage",
+          "Id": "Win.Settings.Mock.Tabs.Page.Video",
+          "Text": "Video",
+          "Layout": {
+            "Type": "Flex",
+            "Direction": "Column",
+            "AlignItems": "Stretch",
+            "GapMain": 0
+          },
+          "Children": [
+            {
+              "Type": "UIScrollView",
+              "Id": "Win.Settings.Mock.Tabs.Video.Scroll",
+              "ScrollDirection": "Vertical",
+              "InnerSizing": "WrapContent",
+              "Flex": { "Grow": 1 },
+              "Layout": {
+                "Type": "Flex",
+                "Direction": "Column",
+                "AlignItems": "Stretch",
+                "GapMain": 16,
+                "Padding": {
+                  "Left": 4,
+                  "Top": 4,
+                  "Right": 4,
+                  "Bottom": 4
+                }
+              },
+              "Children": [
+                {
+                  "Type": "UIGroup",
+                  "Id": "Win.Settings.Mock.Tabs.Video.Section.Main",
+                  "Flex": {
+                    "Grow": 1,
+                    "PreferredWidth": "100%"
+                  },
+                  "Layout": {
+                    "Type": "Flex",
+                    "Direction": "Column",
+                    "AlignItems": "Stretch",
+                    "GapMain": 8
+                  },
+                  "Children": [
+                    {
+                      "Type": "UIButton",
+                      "Id": "Win.Settings.Mock.Tabs.Video.Header",
+                      "Text": "Video",
+                      "Flex": { "PreferredHeight": 28 }
+                    },
+
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Win.Settings.Mock.Tabs.Video.Row.Resolution",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Win.Settings.Mock.Tabs.Video.Lbl.Resolution",
+                          "Text": "Resolution",
+                          "Flex": {
+                            "PreferredWidth": 160,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UIDropDown",
+                          "Id": "Win.Settings.Mock.Tabs.Video.Dd.Resolution",
+                          "Items": [ "1920x1080", "2560x1440", "3840x2160" ],
+                          "SelectedIndex": 0,
+                          "ItemHeight": 28,
+                          "MaxVisibleItems": 6,
+                          "Flex": {
+                            "PreferredWidth": 240,
+                            "PreferredHeight": 28
+                          }
+                        }
+                      ]
+                    },
+
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Win.Settings.Mock.Tabs.Video.Row.Fullscreen",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Win.Settings.Mock.Tabs.Video.Lbl.Fullscreen",
+                          "Text": "Fullscreen",
+                          "Flex": {
+                            "PreferredWidth": 160,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UIDropDown",
+                          "Id": "Win.Settings.Mock.Tabs.Video.Dd.Fullscreen",
+                          "Items": [ "Windowed", "Borderless", "Exclusive Fullscreen" ],
+                          "SelectedIndex": 1,
+                          "ItemHeight": 28,
+                          "MaxVisibleItems": 6,
+                          "Flex": {
+                            "PreferredWidth": 240,
+                            "PreferredHeight": 28
+                          }
+                        }
+                      ]
+                    },
+
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Win.Settings.Mock.Tabs.Video.Row.VSync",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Win.Settings.Mock.Tabs.Video.Lbl.VSync",
+                          "Text": "VSync",
+                          "Flex": {
+                            "PreferredWidth": 160,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UIDropDown",
+                          "Id": "Win.Settings.Mock.Tabs.Video.Dd.VSync",
+                          "Items": [ "Off", "On" ],
+                          "SelectedIndex": 1,
+                          "ItemHeight": 28,
+                          "MaxVisibleItems": 4,
+                          "Flex": {
+                            "PreferredWidth": 160,
+                            "PreferredHeight": 28
+                          }
+                        }
+                      ]
+                    },
+
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Win.Settings.Mock.Tabs.Video.Row.Brightness",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Win.Settings.Mock.Tabs.Video.Lbl.Brightness",
+                          "Text": "Brightness",
+                          "Flex": {
+                            "PreferredWidth": 160,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UISlider",
+                          "Id": "Win.Settings.Mock.Tabs.Video.Slider.Brightness",
+                          "Min": 0,
+                          "Max": 100,
+                          "Steps": 21,
+                          "SnapToSteps": true,
+                          "Orientation": "Horizontal",
+                          "ThumbSize": 16,
+                          "TrackThickness": 6,
+                          "Flex": {
+                            "Grow": 1,
+                            "PreferredHeight": 28
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "Type": "UITabPage",
+          "Id": "Win.Settings.Mock.Tabs.Page.Gameplay",
+          "Text": "Gameplay",
+          "Layout": {
+            "Type": "Flex",
+            "Direction": "Column",
+            "AlignItems": "Stretch",
+            "GapMain": 0
+          },
+          "Children": [
+            {
+              "Type": "UIScrollView",
+              "Id": "Win.Settings.Mock.Tabs.Gameplay.Scroll",
+              "ScrollDirection": "Vertical",
+              "InnerSizing": "WrapContent",
+              "Flex": { "Grow": 1 },
+              "Layout": {
+                "Type": "Flex",
+                "Direction": "Column",
+                "AlignItems": "Stretch",
+                "GapMain": 16,
+                "Padding": {
+                  "Left": 4,
+                  "Top": 4,
+                  "Right": 4,
+                  "Bottom": 4
+                }
+              },
+              "Children": [
+                {
+                  "Type": "UIGroup",
+                  "Id": "Win.Settings.Mock.Tabs.Gameplay.Section.Main",
+                  "Flex": {
+                    "Grow": 1,
+                    "PreferredWidth": "100%"
+                  },
+                  "Layout": {
+                    "Type": "Flex",
+                    "Direction": "Column",
+                    "AlignItems": "Stretch",
+                    "GapMain": 8
+                  },
+                  "Children": [
+                    {
+                      "Type": "UIButton",
+                      "Id": "Win.Settings.Mock.Tabs.Gameplay.Header",
+                      "Text": "Gameplay",
+                      "Flex": { "PreferredHeight": 28 }
+                    },
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Win.Settings.Mock.Tabs.Gameplay.Row.Difficulty",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Win.Settings.Mock.Tabs.Gameplay.Lbl.Difficulty",
+                          "Text": "Difficulty",
+                          "Flex": {
+                            "PreferredWidth": 160,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UIRadioGroup",
+                          "Id": "Settings.Difficulty",
+                          "Items": [ "Easy", "Normal", "Hard", "Nightmare" ],
+                          "SelectedIndex": 1,
+                          "Layout": {
+                            "Type": "Flex",
+                            "Direction": "Column",
+                            "AlignItems": "Stretch",
+                            "GapMain": 6
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "Type": "UITabPage",
+          "Id": "Win.Settings.Mock.Tabs.Page.Controls",
+          "Text": "Controls",
+          "Layout": {
+            "Type": "Flex",
+            "Direction": "Column",
+            "AlignItems": "Stretch",
+            "GapMain": 0
+          },
+          "Children": [
+            {
+              "Type": "UIScrollView",
+              "Id": "Win.Settings.Mock.Tabs.Controls.Scroll",
+              "ScrollDirection": "Vertical",
+              "InnerSizing": "WrapContent",
+              "Flex": { "Grow": 1 },
+              "Layout": {
+                "Type": "Flex",
+                "Direction": "Column",
+                "AlignItems": "Stretch",
+                "GapMain": 16,
+                "Padding": {
+                  "Left": 4,
+                  "Top": 4,
+                  "Right": 4,
+                  "Bottom": 4
+                }
+              },
+              "Children": [
+                {
+                  "Type": "UIGroup",
+                  "Id": "Win.Settings.Mock.Tabs.Controls.Section.Main",
+                  "Flex": {
+                    "Grow": 1,
+                    "PreferredWidth": "100%"
+                  },
+                  "Layout": {
+                    "Type": "Flex",
+                    "Direction": "Column",
+                    "AlignItems": "Stretch",
+                    "GapMain": 8
+                  },
+                  "Children": [
+                    {
+                      "Type": "UIButton",
+                      "Id": "Win.Settings.Mock.Tabs.Controls.Header",
+                      "Text": "Controls",
+                      "Flex": { "PreferredHeight": 28 }
+                    },
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Win.Settings.Mock.Tabs.Controls.Row.Rebind",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Win.Settings.Mock.Tabs.Controls.Lbl.Rebind",
+                          "Text": "Key Bindings",
+                          "Flex": {
+                            "PreferredWidth": 160,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UIButton",
+                          "Id": "Win.Settings.Mock.Tabs.Controls.Btn.Rebind",
+                          "Text": "Open Rebind Screen",
+                          "Flex": {
+                            "PreferredWidth": 220,
+                            "PreferredHeight": 28
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "Type": "UIGroup",
+      "Id": "Win.Settings.Mock.Tabs.BottomBar",
+      "Flex": { "PreferredHeight": 36 },
+      "Layout": {
+        "Type": "Flex",
+        "Direction": "Row",
+        "AlignItems": "Center",
+        "JustifyContent": "End",
+        "GapMain": 8
+      },
+      "Children": [
+        {
+          "Type": "UIButton",
+          "Id": "Win.Settings.Mock.Tabs.Btn.ResetDefaults",
+          "Text": "Reset to Defaults",
+          "Flex": {
+            "PreferredWidth": 160,
+            "PreferredHeight": 28
+          }
+        },
+        {
+          "Type": "UIButton",
+          "Id": "Win.Settings.Mock.Tabs.Btn.Cancel",
+          "Text": "Cancel",
+          "Flex": {
+            "PreferredWidth": 100,
+            "PreferredHeight": 28
+          }
+        },
+        {
+          "Type": "UIButton",
+          "Id": "Win.Settings.Mock.Tabs.Btn.Apply",
+          "Text": "Apply",
+          "Flex": {
+            "PreferredWidth": 100,
+            "PreferredHeight": 28
+          }
+        },
+        {
+          "Type": "UIButton",
+          "Id": "Win.Settings.Mock.Tabs.Btn.Save",
+          "Text": "Save",
+          "Flex": {
+            "PreferredWidth": 100,
+            "PreferredHeight": 28
+          }
+        }
+      ]
+    }
+  ]
+}

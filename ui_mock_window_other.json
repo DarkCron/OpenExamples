@@ -1,0 +1,856 @@
+{
+  "Type": "UIWindow",
+  "Id": "Win.Operations.Mock.Tabs",
+  "Text": "Operations Console",
+  "SizeType": "Fixed",
+  "Size": {
+    "X": 1000,
+    "Y": 640
+  },
+
+  "Layout": {
+    "Type": "Flex",
+    "Direction": "Column",
+    "AlignItems": "Stretch",
+    "GapMain": 12,
+    "Padding": {
+      "Left": 12,
+      "Top": 12,
+      "Right": 12,
+      "Bottom": 12
+    }
+  },
+
+  "Children": [
+    {
+      "Type": "UITabControl",
+      "Id": "Win.Operations.Mock.Tabs.Control",
+      "Flex": {
+        "Grow": 1,
+        "AlignSelf": "Stretch"
+      },
+      "Layout": {
+        "Type": "Flex",
+        "Direction": "Column",
+        "AlignItems": "Stretch",
+        "GapMain": 8
+      },
+
+      "Children": [
+        {
+          "Type": "UITabPage",
+          "Id": "Win.Operations.Mock.Tabs.Page.Overview",
+          "Text": "Overview",
+          "Layout": {
+            "Type": "Flex",
+            "Direction": "Column",
+            "AlignItems": "Stretch",
+            "GapMain": 0
+          },
+          "Children": [
+            {
+              "Type": "UIScrollView",
+              "Id": "Win.Operations.Mock.Tabs.Overview.Scroll",
+              "ScrollDirection": "Vertical",
+              "InnerSizing": "WrapContent",
+              "Flex": { "Grow": 1 },
+              "Layout": {
+                "Type": "Flex",
+                "Direction": "Column",
+                "AlignItems": "Stretch",
+                "GapMain": 16,
+                "Padding": {
+                  "Left": 4,
+                  "Top": 4,
+                  "Right": 4,
+                  "Bottom": 4
+                }
+              },
+              "Children": [
+                {
+                  "Type": "UIGroup",
+                  "Id": "Win.Operations.Mock.Tabs.Overview.Section.KPIs",
+                  "Flex": {
+                    "Grow": 1,
+                    "PreferredWidth": "100%"
+                  },
+                  "Layout": {
+                    "Type": "Flex",
+                    "Direction": "Column",
+                    "AlignItems": "Stretch",
+                    "GapMain": 8
+                  },
+                  "Children": [
+                    {
+                      "Type": "UILabel",
+                      "Id": "Lbl.KPI.Header",
+                      "Text": "Key Performance Indicators",
+                      "Flex": { "PreferredHeight": 28 }
+                    },
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Row.KPI.Line1",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 12
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.KPI.Orders",
+                          "Text": "Open Orders: 128",
+                          "Flex": {
+                            "PreferredWidth": 180,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.KPI.FillRate",
+                          "Text": "Fill Rate: 92%",
+                          "Flex": {
+                            "PreferredWidth": 160,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.KPI.RouteEff",
+                          "Text": "Route Eff.: 78%",
+                          "Flex": {
+                            "PreferredWidth": 160,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UICheckBox",
+                          "Id": "Chk.KPI.AutoPause",
+                          "Text": "Auto-Pause on Shortage",
+                          "Checked": false,
+                          "Flex": { "PreferredHeight": 28 }
+                        }
+                      ]
+                    },
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Row.KPI.Line2",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 12
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.KPI.Cash",
+                          "Text": "Cash: 124,500 ¤",
+                          "Flex": {
+                            "PreferredWidth": 180,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.KPI.Throughput",
+                          "Text": "Throughput: 3,240 u/h",
+                          "Flex": {
+                            "PreferredWidth": 200,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UIRadioGroup",
+                          "Id": "Overview.SortMode",
+                          "Items": [ "By Value", "By Age", "By Distance" ],
+                          "SelectedIndex": 0,
+                          "Layout": {
+                            "Type": "Flex",
+                            "Direction": "Row",
+                            "AlignItems": "Center",
+                            "GapMain": 12
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "Type": "UITextBlock",
+                      "Id": "Txt.KPI.Note",
+                      "Text": "Tip: Toggle Auto-Pause to quickly freeze production chains when upstream shortages are detected. Sort mode affects how lists below prioritize items for attention.",
+                      "Flex": {
+                        "PreferredWidth": 720,
+                        "PreferredHeight": 64,
+                        "Margin": {
+                          "Left": 8,
+                          "Top": 8,
+                          "Right": 8,
+                          "Bottom": 8
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "Type": "UITabPage",
+          "Id": "Win.Operations.Mock.Tabs.Page.Production",
+          "Text": "Production",
+          "Layout": {
+            "Type": "Flex",
+            "Direction": "Column",
+            "AlignItems": "Stretch",
+            "GapMain": 0
+          },
+          "Children": [
+            {
+              "Type": "UIScrollView",
+              "Id": "Win.Operations.Mock.Tabs.Production.Scroll",
+              "ScrollDirection": "Vertical",
+              "InnerSizing": "WrapContent",
+              "Flex": { "Grow": 1 },
+              "Layout": {
+                "Type": "Flex",
+                "Direction": "Column",
+                "AlignItems": "Stretch",
+                "GapMain": 16,
+                "Padding": {
+                  "Left": 4,
+                  "Top": 4,
+                  "Right": 4,
+                  "Bottom": 4
+                }
+              },
+              "Children": [
+                {
+                  "Type": "UIGroup",
+                  "Id": "Section.Production.Filters",
+                  "Flex": { "PreferredWidth": "100%" },
+                  "Layout": {
+                    "Type": "Flex",
+                    "Direction": "Column",
+                    "AlignItems": "Stretch",
+                    "GapMain": 8
+                  },
+                  "Children": [
+                    {
+                      "Type": "UILabel",
+                      "Id": "Lbl.Prod.Filters",
+                      "Text": "Filters",
+                      "Flex": { "PreferredHeight": 28 }
+                    },
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Row.Prod.Filters1",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.Prod.Factory",
+                          "Text": "Factory",
+                          "Flex": {
+                            "PreferredWidth": 120,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UIDropDown",
+                          "Id": "DD.Prod.Factory",
+                          "Items": [ "North Complex", "South Annex", "Harbor Line" ],
+                          "SelectedIndex": 0,
+                          "ItemHeight": 28,
+                          "MaxVisibleItems": 6,
+                          "Flex": {
+                            "PreferredWidth": 260,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.Prod.Category",
+                          "Text": "Category",
+                          "Flex": {
+                            "PreferredWidth": 120,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UIDropDown",
+                          "Id": "DD.Prod.Category",
+                          "Items": [ "Intermediates", "Finished Goods", "Magic Components" ],
+                          "SelectedIndex": 1,
+                          "ItemHeight": 28,
+                          "MaxVisibleItems": 6,
+                          "Flex": {
+                            "PreferredWidth": 240,
+                            "PreferredHeight": 28
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "Type": "UIGroup",
+                  "Id": "Section.Production.Lines",
+                  "Flex": { "PreferredWidth": "100%" },
+                  "Layout": {
+                    "Type": "Flex",
+                    "Direction": "Column",
+                    "AlignItems": "Stretch",
+                    "GapMain": 12
+                  },
+                  "Children": [
+                    {
+                      "Type": "UILabel",
+                      "Id": "Lbl.Prod.Lines",
+                      "Text": "Lines",
+                      "Flex": { "PreferredHeight": 28 }
+                    },
+
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Row.Prod.Line.A",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.Prod.Line.A",
+                          "Text": "Line A (Potions)",
+                          "Flex": {
+                            "PreferredWidth": 220,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UISlider",
+                          "Id": "Slider.Prod.Line.A.Priority",
+                          "Min": 0,
+                          "Max": 10,
+                          "Steps": 11,
+                          "SnapToSteps": true,
+                          "Orientation": "Horizontal",
+                          "ThumbSize": 16,
+                          "TrackThickness": 6,
+                          "Flex": {
+                            "Grow": 1,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UICheckBox",
+                          "Id": "Chk.Prod.Line.A.Enabled",
+                          "Text": "Enabled",
+                          "Checked": true,
+                          "Flex": { "PreferredHeight": 28 }
+                        }
+                      ]
+                    },
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Row.Prod.Line.B",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.Prod.Line.B",
+                          "Text": "Line B (Wards)",
+                          "Flex": {
+                            "PreferredWidth": 220,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UISlider",
+                          "Id": "Slider.Prod.Line.B.Priority",
+                          "Min": 0,
+                          "Max": 10,
+                          "Steps": 11,
+                          "SnapToSteps": true,
+                          "Orientation": "Horizontal",
+                          "ThumbSize": 16,
+                          "TrackThickness": 6,
+                          "Flex": {
+                            "Grow": 1,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UICheckBox",
+                          "Id": "Chk.Prod.Line.B.Enabled",
+                          "Text": "Enabled",
+                          "Checked": true,
+                          "Flex": { "PreferredHeight": 28 }
+                        }
+                      ]
+                    },
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Row.Prod.Line.C",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.Prod.Line.C",
+                          "Text": "Line C (Charms)",
+                          "Flex": {
+                            "PreferredWidth": 220,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UISlider",
+                          "Id": "Slider.Prod.Line.C.Priority",
+                          "Min": 0,
+                          "Max": 10,
+                          "Steps": 11,
+                          "SnapToSteps": true,
+                          "Orientation": "Horizontal",
+                          "ThumbSize": 16,
+                          "TrackThickness": 6,
+                          "Flex": {
+                            "Grow": 1,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UICheckBox",
+                          "Id": "Chk.Prod.Line.C.Enabled",
+                          "Text": "Enabled",
+                          "Checked": false,
+                          "Flex": { "PreferredHeight": 28 }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "Type": "UITabPage",
+          "Id": "Win.Operations.Mock.Tabs.Page.Logistics",
+          "Text": "Logistics",
+          "Layout": {
+            "Type": "Flex",
+            "Direction": "Column",
+            "AlignItems": "Stretch",
+            "GapMain": 0
+          },
+          "Children": [
+            {
+              "Type": "UIScrollView",
+              "Id": "Win.Operations.Mock.Tabs.Logistics.Scroll",
+              "ScrollDirection": "Vertical",
+              "InnerSizing": "WrapContent",
+              "Flex": { "Grow": 1 },
+              "Layout": {
+                "Type": "Flex",
+                "Direction": "Column",
+                "AlignItems": "Stretch",
+                "GapMain": 16,
+                "Padding": {
+                  "Left": 8,
+                  "Top": 8,
+                  "Right": 8,
+                  "Bottom": 8
+                }
+              },
+              "Children": [
+                {
+                  "Type": "UIGroup",
+                  "Id": "Section.Logistics.Routes",
+                  "Flex": { "PreferredWidth": "100%" },
+                  "Layout": {
+                    "Type": "Flex",
+                    "Direction": "Column",
+                    "AlignItems": "Stretch",
+                    "GapMain": 12,
+                    "ChildMargin": {
+                      "Left": 4,
+                      "Top": 4,
+                      "Right": 4,
+                      "Bottom": 4
+                    }
+                  },
+                  "Children": [
+                    {
+                      "Type": "UILabel",
+                      "Id": "Lbl.Log.Routes",
+                      "Text": "Active Routes",
+                      "Flex": { "PreferredHeight": 28 }
+                    },
+
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Row.Log.Route.1",
+                      "Flex": { "PreferredHeight": 36 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 12
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.Log.Route.1",
+                          "Text": "Harbor -> North Complex",
+                          "Flex": {
+                            "PreferredWidth": 300,
+                            "PreferredHeight": 32
+                          }
+                        },
+                        {
+                          "Type": "UIDropDown",
+                          "Id": "DD.Log.Route.1.Mode",
+                          "Items": [ "Balanced", "Rush Delivery", "Bulk" ],
+                          "SelectedIndex": 0,
+                          "ItemHeight": 28,
+                          "MaxVisibleItems": 6,
+                          "Flex": {
+                            "PreferredWidth": 200,
+                            "PreferredHeight": 32
+                          }
+                        },
+                        {
+                          "Type": "UICheckBox",
+                          "Id": "Chk.Log.Route.1.Enabled",
+                          "Text": "Enabled",
+                          "Checked": true,
+                          "Flex": { "PreferredHeight": 32 }
+                        }
+                      ]
+                    },
+
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Row.Log.Route.2",
+                      "Flex": { "PreferredHeight": 36 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 12
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.Log.Route.2",
+                          "Text": "South Annex -> Harbor",
+                          "Flex": {
+                            "PreferredWidth": 300,
+                            "PreferredHeight": 32
+                          }
+                        },
+                        {
+                          "Type": "UIDropDown",
+                          "Id": "DD.Log.Route.2.Mode",
+                          "Items": [ "Balanced", "Rush Delivery", "Bulk" ],
+                          "SelectedIndex": 2,
+                          "ItemHeight": 28,
+                          "MaxVisibleItems": 6,
+                          "Flex": {
+                            "PreferredWidth": 200,
+                            "PreferredHeight": 32
+                          }
+                        },
+                        {
+                          "Type": "UICheckBox",
+                          "Id": "Chk.Log.Route.2.Enabled",
+                          "Text": "Enabled",
+                          "Checked": true,
+                          "Flex": { "PreferredHeight": 32 }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Type": "UITabPage",
+          "Id": "Win.Operations.Mock.Tabs.Page.Market",
+          "Text": "Market",
+          "Layout": {
+            "Type": "Flex",
+            "Direction": "Column",
+            "AlignItems": "Stretch",
+            "GapMain": 0
+          },
+          "Children": [
+            {
+              "Type": "UIScrollView",
+              "Id": "Win.Operations.Mock.Tabs.Market.Scroll",
+              "ScrollDirection": "Vertical",
+              "InnerSizing": "WrapContent",
+              "Flex": { "Grow": 1 },
+              "Layout": {
+                "Type": "Flex",
+                "Direction": "Column",
+                "AlignItems": "Stretch",
+                "GapMain": 16,
+                "Padding": {
+                  "Left": 4,
+                  "Top": 4,
+                  "Right": 4,
+                  "Bottom": 4
+                }
+              },
+              "Children": [
+                {
+                  "Type": "UIGroup",
+                  "Id": "Section.Market.Filters",
+                  "Flex": { "PreferredWidth": "100%" },
+                  "Layout": {
+                    "Type": "Flex",
+                    "Direction": "Column",
+                    "AlignItems": "Stretch",
+                    "GapMain": 8
+                  },
+                  "Children": [
+                    {
+                      "Type": "UILabel",
+                      "Id": "Lbl.Market.Filters",
+                      "Text": "Trade Filters",
+                      "Flex": { "PreferredHeight": 28 }
+                    },
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Row.Market.Filter.Line1",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.Market.Type",
+                          "Text": "Type",
+                          "Flex": {
+                            "PreferredWidth": 120,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UIRadioGroup",
+                          "Id": "Market.Type",
+                          "Items": [ "Buy", "Sell" ],
+                          "SelectedIndex": 0,
+                          "Layout": {
+                            "Type": "Flex",
+                            "Direction": "Row",
+                            "AlignItems": "Center",
+                            "GapMain": 12
+                          }
+                        },
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.Market.Commodity",
+                          "Text": "Commodity",
+                          "Flex": {
+                            "PreferredWidth": 120,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UIDropDown",
+                          "Id": "DD.Market.Commodity",
+                          "Items": [ "Iron Ore", "Crystal Shards", "Aether Vials", "Timber" ],
+                          "SelectedIndex": 1,
+                          "ItemHeight": 28,
+                          "MaxVisibleItems": 6,
+                          "Flex": {
+                            "PreferredWidth": 220,
+                            "PreferredHeight": 28
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+
+                {
+                  "Type": "UIGroup",
+                  "Id": "Section.Market.Orders",
+                  "Flex": { "PreferredWidth": "100%" },
+                  "Layout": {
+                    "Type": "Flex",
+                    "Direction": "Column",
+                    "AlignItems": "Stretch",
+                    "GapMain": 12
+                  },
+                  "Children": [
+                    {
+                      "Type": "UILabel",
+                      "Id": "Lbl.Market.Orders",
+                      "Text": "Order Book",
+                      "Flex": { "PreferredHeight": 28 }
+                    },
+
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Row.Market.Order.1",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.Market.Order.1",
+                          "Text": "Buy 120 Aether @ 45 ¤",
+                          "Flex": {
+                            "PreferredWidth": 300,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UICheckBox",
+                          "Id": "Chk.Market.Order.1.Track",
+                          "Text": "Track",
+                          "Checked": true,
+                          "Flex": { "PreferredHeight": 28 }
+                        },
+                        {
+                          "Type": "UIButton",
+                          "Id": "Btn.Market.Order.1.Fill",
+                          "Text": "Fill",
+                          "Flex": {
+                            "PreferredWidth": 100,
+                            "PreferredHeight": 28
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "Type": "UIGroup",
+                      "Id": "Row.Market.Order.2",
+                      "Flex": { "PreferredHeight": 32 },
+                      "Layout": {
+                        "Type": "Flex",
+                        "Direction": "Row",
+                        "AlignItems": "Center",
+                        "GapMain": 8
+                      },
+                      "Children": [
+                        {
+                          "Type": "UIButton",
+                          "Id": "Lbl.Market.Order.2",
+                          "Text": "Sell 80 Shards @ 62 ¤",
+                          "Flex": {
+                            "PreferredWidth": 300,
+                            "PreferredHeight": 28
+                          }
+                        },
+                        {
+                          "Type": "UICheckBox",
+                          "Id": "Chk.Market.Order.2.Track",
+                          "Text": "Track",
+                          "Checked": false,
+                          "Flex": { "PreferredHeight": 28 }
+                        },
+                        {
+                          "Type": "UIButton",
+                          "Id": "Btn.Market.Order.2.Fill",
+                          "Text": "Fill",
+                          "Flex": {
+                            "PreferredWidth": 100,
+                            "PreferredHeight": 28
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "Type": "UIGroup",
+      "Id": "Win.Operations.Mock.Tabs.BottomBar",
+      "Flex": { "PreferredHeight": 36 },
+      "Layout": {
+        "Type": "Flex",
+        "Direction": "Row",
+        "AlignItems": "Center",
+        "JustifyContent": "End",
+        "GapMain": 8
+      },
+      "Children": [
+        {
+          "Type": "UIButton",
+          "Id": "Btn.Operations.Dispatch",
+          "Text": "Dispatch",
+          "Flex": {
+            "PreferredWidth": 140,
+            "PreferredHeight": 28
+          }
+        },
+        {
+          "Type": "UIButton",
+          "Id": "Btn.Operations.PauseAll",
+          "Text": "Pause All",
+          "Flex": {
+            "PreferredWidth": 120,
+            "PreferredHeight": 28
+          }
+        },
+        {
+          "Type": "UIButton",
+          "Id": "Btn.Operations.Close",
+          "Text": "Close",
+          "Flex": {
+            "PreferredWidth": 100,
+            "PreferredHeight": 28
+          }
+        }
+      ]
+    }
+  ]
+}
